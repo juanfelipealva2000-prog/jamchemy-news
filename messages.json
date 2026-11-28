@@ -1,21 +1,4 @@
 {
   "format": 1,
-  "messages": [
-    {
-      "id": "essai-2026-11-28",
-      "start": "2026-11-28T00:00:00Z",
-      "end": "2026-12-01T00:00:00Z",
-      "title": {
-        "fr": "Message de test",
-        "en": "Test message"
-      },
-      "body": {
-        "fr": "Ceci est un essai du courrier de JamChemy.",
-        "en": "This is a test of the JamChemy mail."
-      },
-      "reward": {
-        "coins": 50
-      }
-    }
-  ]
+  "messages": []
 }
