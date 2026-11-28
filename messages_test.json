@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "messages": [
+    {
+      "id": "test-2026-11-bienvenue",
+      "start": "2026-11-28T00:00:00Z",
+      "end": "2027-12-31T00:00:00Z",
+      "title": {
+        "fr": "Bienvenue dans le courrier !",
+        "en": "Welcome to the mail!",
+        "es": "¡Bienvenido al correo!",
+        "pt_BR": "Bem-vindo ao correio!",
+        "de": "Willkommen in der Post!",
+        "it": "Benvenuto nella posta!",
+        "tr": "Postaya hoş geldin!",
+        "id": "Selamat datang di surat!"
+      },
+      "body": {
+        "fr": "Ceci est un message de test, visible seulement avec le courrier de test du menu DEV. Touche « Récupérer » pour recevoir le cadeau.",
+        "en": "This is a test message, only visible with the test mail of the DEV menu. Tap “Collect” to receive the gift.",
+        "es": "Este es un mensaje de prueba, visible solo con el correo de prueba del menú DEV. Toca «Recoger» para recibir el regalo.",
+        "pt_BR": "Esta é uma mensagem de teste, visível apenas com o correio de teste do menu DEV. Toque em “Resgatar” para receber o presente.",
+        "de": "Dies ist eine Testnachricht, nur mit der Testpost im DEV-Menü sichtbar. Tippe auf „Abholen“, um das Geschenk zu erhalten.",
+        "it": "Questo è un messaggio di prova, visibile solo con la posta di prova del menu DEV. Tocca «Ritira» per ricevere il regalo.",
+        "tr": "Bu bir test mesajıdır, yalnızca DEV menüsündeki test postasıyla görünür. Hediyeyi almak için “Al”a dokun.",
+        "id": "Ini pesan uji, hanya terlihat dengan surat uji di menu DEV. Ketuk “Ambil” untuk menerima hadiah."
+      },
+      "reward": {
+        "coins": 100,
+        "bonuses": {"undo": 1, "hint": 1, "extra_jar": 1}
+      }
+    }
+  ]
+}

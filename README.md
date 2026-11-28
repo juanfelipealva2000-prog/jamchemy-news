@@ -1,1 +1,45 @@
-# jamchemy-news
+# Courrier de JamChemy
+
+Messages envoyés à tous les joueurs de JamChemy, sans mise à jour de l'application.
+Le jeu lit ces fichiers publiés par GitHub Pages :
+
+- `messages.json` : le vrai courrier, vu par tous les joueurs ;
+- `messages_test.json` : le courrier de test, vu seulement quand « Courrier de test » est activé dans le menu DEV.
+
+**Toujours essayer un message dans `messages_test.json` avant de le mettre dans `messages.json`.**
+Une erreur de syntaxe rend tout le fichier illisible : le jeu garde alors le dernier courrier reçu.
+
+## Format
+
+```json
+{
+  "format": 1,
+  "messages": [
+    {
+      "id": "2026-12-merci-givre",
+      "start": "2026-12-01T12:00:00Z",
+      "end": "2027-01-01T12:00:00Z",
+      "min_level": 1,
+      "min_version": "1.0.0",
+      "title": {"fr": "…", "en": "…", "es": "…", "pt_BR": "…", "de": "…", "it": "…", "tr": "…", "id": "…"},
+      "body": {"fr": "…", "en": "…"},
+      "reward": {
+        "coins": 100,
+        "bonuses": {"undo": 1, "hint": 1, "extra_jar": 1},
+        "items": ["lid_driftwood"]
+      }
+    }
+  ]
+}
+```
+
+| Champ | Obligatoire | Rôle |
+|---|---|---|
+| `id` | oui | Identifiant unique, **jamais réutilisé** (un cadeau ne se récupère qu'une fois par identifiant). |
+| `title`, `body` | oui | Titre et texte, une entrée par langue. Langue manquante : l'anglais, puis le français. |
+| `start`, `end` | non | Dates de début et de fin, en heure UTC (le « Z » final). Vérifiées avec l'heure fiable du jeu. |
+| `min_level` | non | Seulement les joueurs arrivés à ce niveau. |
+| `min_version` | non | Seulement les joueurs qui ont au moins cette version du jeu. |
+| `reward` | non | Cadeau : `coins` (pièces), `bonuses` (`undo` = Annuler, `hint` = Indice, `extra_jar` = Pot en plus), `items` (identifiants d'objets de la boutique). Un objet déjà possédé n'est pas donné en double. |
+
+Les messages s'affichent du plus récent (`start`) au plus ancien. Une fois `end` passé, un message disparaît du jeu.
