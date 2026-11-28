@@ -2,6 +2,32 @@
   "format": 1,
   "messages": [
     {
+      "id": "test-bienvenue",
+      "title": {
+        "fr": "Bienvenue dans la cuisine !",
+        "en": "Welcome to the kitchen!",
+        "es": "¡Bienvenido a la cocina!",
+        "pt_BR": "Bem-vindo à cozinha!",
+        "de": "Willkommen in der Küche!",
+        "it": "Benvenuto in cucina!",
+        "tr": "Mutfağa hoş geldin!",
+        "id": "Selamat datang di dapur!"
+      },
+      "body": {
+        "fr": "Merci d'avoir téléchargé JamChemy ! Les pots n'attendent que toi pour retrouver leurs confitures. Voici 25 pièces pour bien commencer ton aventure d'alchimiste. Bonne cuisine !",
+        "en": "Thank you for downloading JamChemy! The jars are waiting for you to sort their jams. Here are 25 coins to start your alchemist adventure. Happy cooking!",
+        "es": "¡Gracias por descargar JamChemy! Los tarros solo te esperan a ti para recuperar sus mermeladas. Aquí tienes 25 monedas para empezar bien tu aventura de alquimista. ¡Buena cocina!",
+        "pt_BR": "Obrigado por baixar JamChemy! Os potes só esperam por você para reencontrar suas geleias. Aqui estão 25 moedas para começar bem sua aventura de alquimista. Boa cozinha!",
+        "de": "Danke, dass du JamChemy heruntergeladen hast! Die Gläser warten nur auf dich, um ihre Marmeladen wiederzufinden. Hier sind 25 Münzen für einen guten Start in dein Alchemisten-Abenteuer. Viel Spaß beim Kochen!",
+        "it": "Grazie per aver scaricato JamChemy! I barattoli aspettano solo te per ritrovare le loro marmellate. Ecco 25 monete per iniziare al meglio la tua avventura da alchimista. Buona cucina!",
+        "tr": "JamChemy'yi indirdiğin için teşekkürler! Kavanozlar reçellerine kavuşmak için seni bekliyor. Simyacı maceranı güzel başlatman için işte 25 altın. Afiyet olsun!",
+        "id": "Terima kasih telah mengunduh JamChemy! Toples-toples menunggumu untuk menemukan kembali selainya. Ini 25 koin untuk memulai petualangan alkemismu. Selamat memasak!"
+      },
+      "reward": {
+        "coins": 25
+      }
+    },
+    {
       "id": "test-2026-11-bienvenue",
       "start": "2026-11-28T00:00:00Z",
       "end": "2027-12-31T00:00:00Z",
@@ -27,7 +53,11 @@
       },
       "reward": {
         "coins": 100,
-        "bonuses": {"undo": 1, "hint": 1, "extra_jar": 1}
+        "bonuses": {
+          "undo": 1,
+          "hint": 1,
+          "extra_jar": 1
+        }
       }
     }
   ]
