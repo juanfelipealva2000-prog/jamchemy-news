@@ -50,3 +50,19 @@ Les messages s'affichent du plus récent (`start`) au plus ancien. Une fois `end
 https://juanfelipealva2000-prog.github.io/jamchemy-news/privacy.html — c'est l'adresse à
 donner dans la Play Console et dans les réglages du jeu. Date de mise à jour en haut de
 chaque langue, à changer à chaque modification.
+
+## Réglages à distance (`config.json`)
+
+Le jeu lit `config.json` au lancement et au retour dans le jeu (au plus toutes les
+5 minutes), et garde la dernière version sur le téléphone. Une valeur absente, mal
+écrite ou hors des bornes est ignorée : le jeu garde alors sa valeur par défaut.
+
+| Réglage | Rôle | Par défaut | Bornes |
+|---|---|---|---|
+| `interstitial_from_level` | première pub entre niveaux après ce niveau | 12 | 1 à 1000 |
+| `interstitial_every` | une pub tous les N niveaux gagnés | 3 | 1 à 20 |
+| `interstitial_gap_seconds` | écart minimal entre deux pubs (secondes) | 180 | 30 à 3600 |
+| `rewarded_bonus_per_day` | vidéos de bonus par jour | 5 | 0 à 20 |
+
+Garder `"format": 1`. Vérifier le JSON avant de publier (une virgule en trop rend le
+fichier illisible, et le jeu l'ignore entièrement).

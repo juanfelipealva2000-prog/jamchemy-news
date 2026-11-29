@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "ads": {
+    "interstitial_from_level": 12,
+    "interstitial_every": 3,
+    "interstitial_gap_seconds": 180,
+    "rewarded_bonus_per_day": 5
+  }
+}
