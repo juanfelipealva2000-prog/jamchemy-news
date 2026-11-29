@@ -43,3 +43,10 @@ Une erreur de syntaxe rend tout le fichier illisible : le jeu garde alors le der
 | `reward` | non | Cadeau : `coins` (pièces), `bonuses` (`undo` = Annuler, `hint` = Indice, `extra_jar` = Pot en plus), `items` (identifiants d'objets de la boutique). Un objet déjà possédé n'est pas donné en double. |
 
 Les messages s'affichent du plus récent (`start`) au plus ancien. Une fois `end` passé, un message disparaît du jeu.
+
+## Politique de confidentialité
+
+`privacy.html` : politique de confidentialité du jeu (français et anglais), publiée à
+https://juanfelipealva2000-prog.github.io/jamchemy-news/privacy.html — c'est l'adresse à
+donner dans la Play Console et dans les réglages du jeu. Date de mise à jour en haut de
+chaque langue, à changer à chaque modification.
