@@ -63,6 +63,7 @@ Le jeu lit `config.json` au lancement et au retour dans le jeu (au plus toutes l
 | `interstitial_every` | une pub tous les N niveaux gagnés | 3 | 1 à 20 |
 | `interstitial_gap_seconds` | écart minimal entre deux pubs (secondes) | 180 | 30 à 3600 |
 | `rewarded_bonus_per_day` | vidéos de bonus par jour | 5 | 0 à 20 |
+| `tester_menu` | 1 = ligne « Testeur : aller au niveau » dans les réglages (test fermé ; remettre à 0 avant la mise en production) | 0 | 0 à 1 |
 
 Garder `"format": 1`. Vérifier le JSON avant de publier (une virgule en trop rend le
 fichier illisible, et le jeu l'ignore entièrement).
